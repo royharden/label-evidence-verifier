@@ -10,6 +10,11 @@ authored word observations → seven conservative machine findings → escaped
 JSON/HTML views → separate attributed review annotations and replay. The three
 examples are software scenario designs, not executed independent pilots.
 
+The local synthetic journey is executable with Python 3.12 and the declared
+Pydantic 2 dependency. `tests/test_demo_journey.py` starts the installed
+`labelverify` console. A passing synthetic run does not close legal approval,
+OCR measurement, publication, or the genuine admission study.
+
 After explicit runtime activation and legitimate dependency availability
 (Python 3.12+, declared Pydantic 2/setuptools), the intended journey is:
 
